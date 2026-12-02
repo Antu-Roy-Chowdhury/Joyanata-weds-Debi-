@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { CalendarDays, Check, ChevronLeft, ChevronRight, Copy, GraduationCap, Heart, Home, MapPin, Menu, Phone, Share2, UsersRound, X } from 'lucide-react';
+import { CalendarDays, Check, ChevronLeft, ChevronRight, Copy, Heart, Home, MapPin, Menu, Phone, Share2, UsersRound, X } from 'lucide-react';
 import './style.css';
 import './redesign.css';
 
