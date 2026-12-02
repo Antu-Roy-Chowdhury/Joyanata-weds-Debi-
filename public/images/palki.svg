@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" fill="none" role="img" aria-label="পালকি">
+  <path d="M9 74h102" stroke="#841022" stroke-width="5" stroke-linecap="round"/>
+  <path d="M23 74V43c0-16 16-29 37-29s37 13 37 29v31" fill="#fff4dc" stroke="#841022" stroke-width="4"/>
+  <path d="M23 45c8-7 17-10 37-10s29 3 37 10" stroke="#d99c32" stroke-width="5"/>
+  <path d="M32 74V48c4-6 10-9 16-10v36m40 0V48c-4-6-10-9-16-10v36" fill="#b31528" stroke="#a00c20" stroke-width="2"/>
+  <path d="M48 74V38m24 36V38" stroke="#d99c32" stroke-width="2"/>
+  <path d="M51 74V48c0-5 4-9 9-9s9 4 9 9v26" fill="#fff8e9" stroke="#841022" stroke-width="2"/>
+  <path d="M60 17v-9m-6 3 6-5 6 5" stroke="#d99c32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="60" cy="12" r="3" fill="#d99c32"/>
+  <path d="M18 79h84M31 80l-5 10m63-10 5 10" stroke="#841022" stroke-width="4" stroke-linecap="round"/>
+  <path d="M42 23c-6 3-10 7-13 13m49-13c6 3 10 7 13 13" stroke="#d99c32" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="60" cy="56" r="5" fill="#d99c32"/><path d="M60 47v18m-9-9h18" stroke="#b31528" stroke-width="1.5"/>
+</svg>
