@@ -131,4 +131,16 @@ display: flex;
 @media(max-width:390px){.hero{padding:16px 8px 28px}.hero-card{border-width:7px}.card-inner{padding:20px 7px 24px}.hero h1{font-size:3.2rem}.hero-names{font-size:1.23rem}.count-unit{min-width:56px}.welcome{padding:10px}.welcome-content{padding:25px 11px}.welcome-names{line-height:1.65}.person-card .profile-detail{font-size:.91rem}}
 @media(max-width:600px){.couple-art{order:-1}}
 .person-card .profile-detail svg{transition:transform .3s ease,color .3s ease}.person-card .profile-detail:hover svg{transform:rotate(-9deg) scale(1.12);color:#a8172b}
+.person-card .profile-detail.address-detail {
+  display: block;
+  padding-left: 26px; /* 18px icon + 8px gap */
+  text-indent: -26px; /* pulls only the icon + label line back left */
+  line-height: 1.6;
+}
+
+.person-card .profile-detail.address-detail svg {
+  display: inline-block;
+  vertical-align: -3px;
+  margin-right: 8px;
+}
 @media(prefers-reduced-motion:reduce){.page-main,.art-seal,.role-mark{animation:none}.role-line,.role-pill{transition:none}}

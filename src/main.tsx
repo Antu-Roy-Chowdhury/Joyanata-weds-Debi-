@@ -93,16 +93,17 @@ function App() {
           <h3>শ্রীমান জয়ন্ত রায় চৌধুরী</h3>
           {/* <p className="qualification"><GraduationCap size={18} /> এম.এস.এস (রাষ্ট্রবিজ্ঞান), এম.সি. কলেজ</p> */}
           <div className="person-rule" />
-          <p className="profile-detail"><UsersRound size={18} /><span>পিতা:</span> শ্রীযুক্ত তাপস রায় চৌধুরী</p>
-          <p className="profile-detail"><Heart size={18} /><span>মাতা:</span> শ্রীযুক্তা টিটু রায় চৌধুরী</p>
-          <p className="profile-detail"><Home size={18} /><span>বর্তমান নিবাস:</span> ইনাতগঞ্জ বাজার, নবীগঞ্জ, হবিগঞ্জ</p>
-          <div className="profile-detail">
-            <MapPin size={18} />
-            <div>
-              <span>স্থায়ী নিবাস:</span>
-              <p>গ্রাম: ভাটী সমীপুর,<br />থানা: আজমিরীগঞ্জ, জেলা: হবিগঞ্জ</p>
-            </div>
-          </div>
+          <p className="profile-detail"><UsersRound size={18} /><span> পিতা:</span> শ্রীযুক্ত তাপস রায় চৌধুরী</p>
+          <p className="profile-detail"><Heart size={18} /><span> মাতা:</span> শ্রীযুক্তা টিটু রায় চৌধুরী</p>
+          <p className="profile-detail"><Home size={18} /><span> বর্তমান নিবাস:</span> ইনাতগঞ্জ বাজার, নবীগঞ্জ, হবিগঞ্জ</p>
+          <p className="profile-detail address-detail">
+  <MapPin size={18} />
+  <span>স্থায়ী নিবাস:</span>
+  <br />
+  গ্রামঃ ভাটি সমীপুর,
+  <br />
+  থানাঃ আজমিরীগঞ্জ, জেলাঃ হবিগঞ্জ
+</p>
         </article>
 
         <div className="couple-art reveal">
@@ -130,16 +131,23 @@ function App() {
 </div>
           <h3>শ্রীমতী দেবী রায়</h3>
           {/* <p className="qualification"><GraduationCap size={18} /> এম.এস.এস (ইকোনমিকস), মৌলভীবাজার সরকারি কলেজ</p> */}
-          <div className="person-rule" />
-          <p className="profile-detail"><UsersRound size={18} /><span>পিতা:</span> শ্রীযুক্ত বীরেন্দ্র রায়</p>
-          <p className="profile-detail"><Heart size={18} /><span>মাতা:</span> শ্রীযুক্তা রেবা রায়</p>
-          <div className="profile-detail">
-            <MapPin size={18} />
-            <div>
-              <span>নিবাস:</span>
-              <p>গ্রামঃ মধ্যসমত,ইনাতগঞ্জ, <br />থানাঃ নবীগঞ্জ, জেলাঃ হবিগঞ্জ</p>
-            </div>
-          </div>
+         <div className="person-rule" />
+<p className="profile-detail">
+  <UsersRound size={18} />
+  <span> পিতা:</span> শ্রীযুক্ত বীরেন্দ্র রায়
+</p>
+<p className="profile-detail">
+  <Heart size={18} />
+  <span> মাতা:</span> শ্রীযুক্তা রেবা রায়
+</p>
+<p className="profile-detail address-detail">
+  <MapPin size={18} />
+  <span>বর্তমান ও স্থায়ী নিবাস:</span>
+  <br />
+  গ্রামঃ মধ্যসমত, ইনাতগঞ্জ,
+  <br />
+  থানাঃ নবীগঞ্জ, জেলাঃ হবিগঞ্জ
+</p>
         </article>
       </div>
     </div>
@@ -253,7 +261,7 @@ function App() {
             </div>
             <div>
               <dt>প্রীতিভোজ</dt>
-              <dd className="event-time">দুপুর ১টা হইতে</dd>
+              <dd className="event-time">দুপুর ১ ঘটিকা হইতে</dd>
             </div>
             <div>
               <dt>অনুষ্ঠানের স্থান</dt>
