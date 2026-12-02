@@ -131,13 +131,13 @@ function App() {
           <h3>শ্রীমতী দেবী রায়</h3>
           {/* <p className="qualification"><GraduationCap size={18} /> এম.এস.এস (ইকোনমিকস), মৌলভীবাজার সরকারি কলেজ</p> */}
           <div className="person-rule" />
-          <p className="profile-detail"><UsersRound size={18} /><span>পিতা:</span> শ্রীযুক্ত বিরেন্দ্র রায়</p>
+          <p className="profile-detail"><UsersRound size={18} /><span>পিতা:</span> শ্রীযুক্ত বীরেন্দ্র রায়</p>
           <p className="profile-detail"><Heart size={18} /><span>মাতা:</span> শ্রীযুক্তা রেবা রায়</p>
           <div className="profile-detail">
             <MapPin size={18} />
             <div>
               <span>নিবাস:</span>
-              <p>গ্রাম—মধ্যসমত,<br />ইনাতগঞ্জ, থানা—নবীগঞ্জ, জেলা—হবিগঞ্জ</p>
+              <p>গ্রামঃ মধ্যসমত,ইনাতগঞ্জ, <br />থানাঃ নবীগঞ্জ, জেলাঃ হবিগঞ্জ</p>
             </div>
           </div>
         </article>
