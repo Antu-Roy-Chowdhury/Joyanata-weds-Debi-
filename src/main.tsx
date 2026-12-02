@@ -18,7 +18,7 @@ const receptionCalendar = () => {
     'DTSTAMP:20261201T000000Z',
     'DTSTART:20261212T070000Z',
     'DTEND:20261212T100000Z',
-    'SUMMARY:মঙ্গলাচরণ ও প্রীতিভোজ — জয়ন্ত ও দেবী',
+    'SUMMARY:বৌভাত ও প্রীতিভোজ — জয়ন্ত ও দেবী',
     'LOCATION: শিবপাশা\\, নবীগঞ্জ\\, হবিগঞ্জ',
     'DESCRIPTION:জয়ন্ত ও দেবীর বৌভাত ও প্রীতিভোজ অনুষ্ঠান',
     'END:VEVENT',
@@ -158,12 +158,12 @@ function App() {
               <Butterfly />
             </p>
             <Motif />
-            <h3 className="letter-heading">যথাবিহিত সম্মানপূর্বক নিবেদনমিদং</h3>
+            <h3 className="letter-heading">যথাবিহিত সম্মানপূর্বক নিবেদন</h3>
 
             <div className="letter-copy">
               <p className="letter-salutation">মহাশয়/মহাশয়া,</p>
               <p>
-                শ্রীশ্রীপ্রজাপতির আশীর্বাদে ও মাঙ্গলিক আচারে সনাতন ধর্মের পবিত্র বেদামন্ত্র উচ্চারণের মধ্য দিয়ে নির্ধারিত শুভলগ্নে আগামী{' '}
+                শ্রীশ্রীপ্রজাপতির আশীর্বাদে ও মাঙ্গলিক আচারে সনাতন ধর্মের পবিত্র মন্ত্র উচ্চারণের মধ্য দিয়ে নির্ধারিত শুভলগ্নে আগামী{' '}
                 <span className="letter-highlight">২২শে অগ্রহায়ণ ১৪৩৩ বাং, (০৯ ডিসেম্বর ২০২৬ ইং) বুধবার</span> আমার জ্যেষ্ঠপুত্র,{' '}
                 <span className="letter-highlight">জয়ন্ত রায় চৌধুরীর</span> সহিত মধ্যসমত নিবাসী শ্রীযুক্ত বিরেন্দ্র রায়ের কনিষ্ঠা কন্যা{' '}
                 <span className="letter-highlight">দেবী রায়ের</span> শুভ পরিণয় অনুষ্ঠিত হইবে।
@@ -171,7 +171,7 @@ function App() {
               <p>
                 উক্ত মাঙ্গলিক অনুষ্ঠানে আপনি সবান্ধবে উপস্থিত থাকিয়া নবদম্পতিকে আশীর্বাদ ও প্রীতিভোজনে অংশগ্রহণ করিয়া আমাদের বাধিত করিবেন।
               </p>
-              <p className="letter-apology">পত্র দ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।</p>
+              <p className="letter-apology">পত্র দ্বারা নিমন্ত্রণের ত্রুটি মার্জনা করবেন।</p>
 
               <div className="signature">
                 <p className="signature-lead">বিনয়াবনত—</p>
@@ -240,7 +240,7 @@ function App() {
             <UsersRound size={26} />
           </div>
           <p className="event-type">প্রীতিভোজের অনুষ্ঠান</p>
-          <h3>মঙ্গলাচরণ</h3>
+          <h3>বৌভাত</h3>
           <Motif light />
           <dl>
             <div>
@@ -275,11 +275,11 @@ function App() {
           </div>
         </article>
       </div>
-    </div>
+    </div> 
   </section>
 )}
       {page === 'venues' && <section id="venues" className="venues-section"><div className="section-wrap"><SectionHead eyebrow="আসার ঠিকানা" title="অনুষ্ঠানের স্থান" /><div className="venue-grid"><article className="venue-card reveal"><div className="venue-map" aria-hidden="true"><span className="map-pin"><MapPin size={28} /></span></div><div className="venue-info"><span className="venue-number">বিবাহের স্থান</span><h3>বিবাহ বাসর</h3><p>মধ্যসমত, ইনাতগঞ্জ, নবীগঞ্জ, হবিগঞ্জ</p><a href={weddingMap} target="_blank" rel="noopener noreferrer">Google Maps-এ দেখুন <MapPin size={16} /></a></div></article><article className="venue-card reveal"><div className="venue-map second" aria-hidden="true"><span className="map-pin"><MapPin size={28} /></span></div><div className="venue-info"><span className="venue-number">প্রীতিভোজের স্থান</span><h3>বৌভাত ও প্রীতিভোজ</h3><p>শিবপাশা, নবীগঞ্জ, হবিগঞ্জ</p><a href={receptionMap} target="_blank" rel="noopener noreferrer">Google Maps-এ দেখুন <MapPin size={16} /></a></div></article></div></div></section>}
-      {page === 'family' && <section className="family-section"><div className="family-panel reveal"><span className="family-flower">✿</span><SectionHead eyebrow="পরিবারের পক্ষ থেকে" title="অভ্যর্থনায়" light /><div className="family-names"><p>তাপস রায় চৌধুরী</p><span>✧</span><p>টিটু রায় চৌধুরী</p><span>✧</span><p>অন্তু রায় চৌধুরী</p></div><span className="family-flower bottom">✿</span></div></section>}
+      {page === 'family' && <section className="family-section"><div className="family-panel reveal"><span className="family-flower">✿</span><SectionHead eyebrow="পরিবারের পক্ষ থেকে" title="অভ্যর্থনায়" light /><div className="family-names"><p>তাপস রায় চৌধুরী</p><span>✧</span><p>টিটু রায় চৌধুরী</p></div><span className="family-flower bottom">✿</span></div></section>}
       {page === 'contact' && <section id="contact" className="contact-section"><div className="section-wrap"><SectionHead eyebrow="যেকোনো জিজ্ঞাসায়" title="প্রয়োজনে" /><p className="contact-subtitle">অনুষ্ঠান সম্পর্কে জানতে আমাদের সঙ্গে যোগাযোগ করুন</p><div className="contact-grid"><a className="contact-card reveal" href="tel:+8801717698708"><span className="phone-icon"><Phone size={25} /></span><span className="contact-name">তাপস রায় চৌধুরী</span><span className="phone-number">০১৭১৭৬৯৮৭০৮</span><span className="call-text">কল করুন</span></a><a className="contact-card reveal" href="tel:+8801710907476"><span className="phone-icon"><Phone size={25} /></span><span className="contact-name">অন্তু রায় চৌধুরী</span><span className="phone-number">০১৭১০৯০৭৪৭৬</span><span className="call-text">কল করুন</span></a></div></div></section>}
       {page === 'blessings' && <section className="closing-section"><Petals gold /><div className="closing-inner reveal"><div className="closing-ornament"><span className="brand closing-logo" aria-hidden="true"><img src="/images/palki.svg" alt="" /><span>জয়ন্ত <b>ও</b> দেবী</span></span></div><p className="eyebrow">সপরিবারে উপস্থিত থাকবেন</p><h2>আপনাদের সাদর আমন্ত্রণ</h2><Motif light /><p className="closing-message">আপনাদের উপস্থিতি ও আশীর্বাদ নবদম্পতির নতুন জীবনের পথচলাকে আরও আনন্দময় করে তুলবে।</p><p className="closing-blessing">শুভ পরিণয়</p><p className="closing-names">জয়ন্ত <span>ও</span> দেবী</p><button className="share-btn" onClick={share}>{shared ? <Check size={18} /> : <Share2 size={18} />} {shared ? 'লিংক কপি হয়েছে' : 'নিমন্ত্রণ শেয়ার করুন'}</button></div></section>}
     </main><div className="page-controls"><span className="page-count">{bengali(pageIndex + 1)} / {bengali(pageOrder.length)}</span><div className="page-control-buttons">{pageIndex > 0 && <a href={pageLink(pageOrder[pageIndex - 1])} onClick={e => { e.preventDefault(); go(pageOrder[pageIndex - 1]) }}><ChevronLeft size={19} /> {nav[pageIndex - 1][1]}</a>}{pageIndex < pageOrder.length - 1 && <a className="next-page" href={pageLink(pageOrder[pageIndex + 1])} onClick={e => { e.preventDefault(); go(pageOrder[pageIndex + 1]) }}>{nav[pageIndex + 1][1]} <ChevronRight size={19} /></a>}</div></div><nav className="mobile-tabbar" aria-label="দ্রুত নেভিগেশন">{[['home', 'শুরু', <Home size={20} />], ['couple', 'বর-কনে', <Heart size={20} />], ['events', 'অনুষ্ঠান', <CalendarDays size={20} />], ['contact', 'যোগাযোগ', <Phone size={20} />]].map(([key, label, icon]) => <a key={String(key)} href={pageLink(String(key))} className={page === key ? 'active' : ''} onClick={e => { e.preventDefault(); go(String(key)) }}>{icon}<span>{label}</span></a>)}</nav><footer><div className="footer-flourish">✦ ─ ❀ ─ ✦</div><p>With love and blessings</p><p>Website by <a href="https://www.anturoychowdhury.me" target="_blank" rel="noopener noreferrer">Antu Roy Chowdhury</a></p></footer><div className="floating-controls"><button onClick={share} aria-label="নিমন্ত্রণ শেয়ার করুন">{shared ? <Check size={19} /> : <Copy size={19} />}</button></div></div></>;
